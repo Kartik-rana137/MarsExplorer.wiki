@@ -117,7 +117,6 @@ cd android && gradle assembleDebug
 GitHub Actions builds and checks all three apps. It runs when:
 
 - a **version tag** such as `v1.0.0` is pushed: the apps are then published as a **release**;
-- anything is pushed to the `app-builds` branch;
 - someone presses *Run workflow* on the Actions tab.
 
 | Job | Runs on | Does |
